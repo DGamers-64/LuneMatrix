@@ -1,0 +1,23 @@
+{
+  "name": "lunematrix",
+  "version": "1.0.0",
+  "description": "LuneMatrix es una librería pequeña para definir matrices y trabajar sobre ellas",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DGamers-64/LuneMatrix.git"
+  },
+  "keywords": [
+    "matrix",
+    "matriz"
+  ],
+  "author": "xLune64",
+  "license": "GPL-3.0-or-later",
+  "bugs": {
+    "url": "https://github.com/DGamers-64/LuneMatrix/issues"
+  },
+  "homepage": "https://github.com/DGamers-64/LuneMatrix#readme"
+}
