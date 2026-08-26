@@ -94,4 +94,10 @@ export default class LuneMatrix {
         const centroY = Math.floor((this.height - 1) / 2)
         return { x: centroX, y: centroY }
     }
+
+    getRelative(x, y, dx, dy) {
+        if (!this.inBounds(x, y)) throw new Error(`Index out of bounds: (${x}, ${y})`)
+        if (!this.inBounds(x+dx, y+dy)) throw new Error(`Index out of bounds: (${x+dx}, ${y+dy})`)
+        return this.matrix[this.index(x+dx,y+dy)]
+    }
 }

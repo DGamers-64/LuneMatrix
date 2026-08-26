@@ -40,4 +40,6 @@ export default class LuneMatrix<T = any> {
     isCenter(x: number, y: number): boolean
     getCenter(): T
     getCenterPos(): { x: number, y: number }
+    
+    getRelative(x: number, y: number, dx: number, dy: number): T
 }
