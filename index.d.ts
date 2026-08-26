@@ -43,4 +43,5 @@ export default class LuneMatrix<T = any> {
     getCenterPos(): { x: number, y: number }
     
     getRelative(x: number, y: number, dx: number, dy: number): T
+    getSize(): number
 }

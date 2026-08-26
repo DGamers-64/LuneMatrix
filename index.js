@@ -108,4 +108,8 @@ export default class LuneMatrix {
     getRelative(x, y, dx, dy) {
         return this.get(x+dx, y+dy)
     }
+
+    getSize() {
+        return this.width * this.height
+    }
 }
