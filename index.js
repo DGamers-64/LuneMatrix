@@ -78,6 +78,16 @@ export default class LuneMatrix {
             }
         }
     }
+    
+    map(callback) {
+        let newMatrix = new LuneMatrix(this.width, this.height)
+        for (let y = 0; y < this.height; y++) {
+            for (let x = 0; x < this.width; x++) {
+                newMatrix.set(x, y, callback(this.get(x,y),x,y))
+            }
+        }
+        return newMatrix
+    }
 
     isCenter(x, y) {
         const { x: cx, y: cy } = this.getCenterPos()
@@ -96,8 +106,6 @@ export default class LuneMatrix {
     }
 
     getRelative(x, y, dx, dy) {
-        if (!this.inBounds(x, y)) throw new Error(`Index out of bounds: (${x}, ${y})`)
-        if (!this.inBounds(x+dx, y+dy)) throw new Error(`Index out of bounds: (${x+dx}, ${y+dy})`)
-        return this.matrix[this.index(x+dx,y+dy)]
+        return this.get(x+dx, y+dy)
     }
 }

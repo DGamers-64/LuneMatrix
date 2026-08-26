@@ -36,6 +36,7 @@ export default class LuneMatrix<T = any> {
     getAdj(x: number, y: number, diagonals?: boolean): LuneMatrixAdj<T>
 
     forEach(callback: (value: T, x: number, y: number) => void): void
+    map<U>(callback: (value: T, x: number, y: number) => U): LuneMatrix<U>
 
     isCenter(x: number, y: number): boolean
     getCenter(): T
